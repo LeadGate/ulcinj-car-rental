@@ -75,7 +75,7 @@ const CrossBorderMontenegro = () => {
         <DataTable headers={["Company", "Cross-border fee", "Notes"]} rows={[
           ["Europcar Montenegro", "€6.05/day (max €60.50)", "Kosovo, Greece, Bulgaria, Romania not allowed"],
           ["Sixt Montenegro", "€40 flat", "Kosovo not included"],
-          ["MTL Rent", "€50 flat + 200 km/day", "€0.10/km over the daily limit"],
+          ["MTL Rent a Car", "€50 flat, unlimited crossings", "Written permission required"],
           ["CarWiz", "€50 flat", "All countries"],
           ["Stella Car", "€25 flat", "Kosovo banned"],
         ]} />

@@ -159,6 +159,15 @@ function patchHead(html, { slug, canonical, title, description, cfg }) {
       `<meta name="twitter:title" content="${tTitle}" />`, `    <meta name="twitter:title" content="${tTitle}" />`);
     html = replaceOrInsert(html, /<meta name="twitter:image" content="[^"]*"\s*\/?>/,
       `<meta name="twitter:image" content="${img}" />`, `    <meta name="twitter:image" content="${img}" />`);
+    const imgType = /\.webp$/i.test(cfg.article.image) ? 'image/webp' : /\.png$/i.test(cfg.article.image) ? 'image/png' : null;
+    if (imgType) {
+      html = html.replace(/<meta property="og:image:type" content="[^"]*"\s*\/?>/, `<meta property="og:image:type" content="${imgType}" />`);
+    }
+  }
+  // Hero LCP preload — per-route stable public image (same URL as the CSS/img hero)
+  if (cfg && cfg.preloadImage) {
+    const pre = escAttr(cfg.preloadImage);
+    html = html.replace(/<\/head>/, `    <link rel="preload" as="image" href="${pre}" fetchpriority="high" />\n  </head>`);
   }
   // Inject BreadcrumbList JSON-LD before </head>
   const crumbs = {
@@ -171,6 +180,12 @@ function patchHead(html, { slug, canonical, title, description, cfg }) {
   };
   const crumbBlock = `    <script type="application/ld+json">\n${JSON.stringify(crumbs, null, 2)}\n    </script>\n  </head>`;
   html = html.replace(/<\/head>/, crumbBlock);
+
+  // A route that ships its own Service/AggregateOffer must not also carry the homepage one
+  // inherited from index.html — otherwise the page emits two conflicting price offers.
+  if (cfg && Array.isArray(cfg.extraSchemas) && cfg.extraSchemas.some((s) => s['@type'] === 'Service')) {
+    html = html.replace(/\s*<script type="application\/ld\+json">\s*\{\s*"@context":\s*"https:\/\/schema\.org",\s*"@type":\s*"Service"[\s\S]*?<\/script>/, '');
+  }
 
   // Optional Article + FAQPage JSON-LD from routes config
   if (cfg) {
@@ -191,6 +206,7 @@ function patchHead(html, { slug, canonical, title, description, cfg }) {
       if (cfg.article.wordCount) article.wordCount = cfg.article.wordCount;
       const _ab = cfg.article.articleBody || cfg.article.body;
       if (_ab) article.articleBody = _ab;
+      if (cfg.article.speakable) article.speakable = cfg.article.speakable;
       blocks.push(`    <script type="application/ld+json">\n${JSON.stringify(article, null, 2)}\n    </script>`);
     }
     if (Array.isArray(cfg.faqs) && cfg.faqs.length > 0) {

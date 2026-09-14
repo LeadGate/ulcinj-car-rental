@@ -6,6 +6,7 @@ const AirportTransfers = lazy(() => import("./pages/AirportTransfers"));
 const BeachesDayTrips = lazy(() => import("./pages/BeachesDayTrips"));
 const DrivingParkingGuide = lazy(() => import("./pages/DrivingParkingGuide"));
 const CrossBorderMontenegro = lazy(() => import("./pages/CrossBorderMontenegro"));
+const CarRentalPrices = lazy(() => import("./pages/CarRentalPrices"));
 const FAQ = lazy(() => import("./pages/FAQ"));
 const About = lazy(() => import("./pages/About"));
 const Contact = lazy(() => import("./pages/Contact"));
@@ -30,6 +31,7 @@ const App = () => (
             <Route path="/beaches-day-trips" element={<BeachesDayTrips />} />
             <Route path="/driving-parking-guide" element={<DrivingParkingGuide />} />
             <Route path="/cross-border-car-rental-montenegro" element={<CrossBorderMontenegro />} />
+            <Route path="/ulcinj-car-rental-prices" element={<CarRentalPrices />} />
             <Route path="/faq" element={<FAQ />} />
             <Route path="/about" element={<About />} />
             <Route path="/contact" element={<Contact />} />

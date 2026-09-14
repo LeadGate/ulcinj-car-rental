@@ -64,7 +64,7 @@ const Footer = () => (
       <div className="mt-8 pt-6 border-t border-primary-foreground/20 text-sm opacity-60">
         <p className="mb-2">Affiliate disclosure: This site contains links to car rental partners. We may earn a commission at no extra cost to you.</p>
         <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
-          <p>Last updated: May 2026</p>
+          <p>Last updated: September 2026</p>
           <p>&copy; {new Date().getFullYear()} ulcinj-car-rental.com</p>
         </div>
       </div>
