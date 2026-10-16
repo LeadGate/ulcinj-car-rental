@@ -99,7 +99,11 @@ const AffiliateWidget = () => {
         }
         // Node count, not the Astro selector list: this widget renders via
         // <div>+<a> only, so iframe/form/input/button never match here.
-        const nodes = containerRef.current.querySelectorAll("*").length;
+        // The Localrent widget renders inside the open shadow root of <mrc-widget>;
+        // querySelectorAll("*") does not enter it, so count shadow nodes too
+        // (memory feedback_localrent_widget_shadow_dom_false_fallback_2026_10_07).
+        const all = Array.from(containerRef.current.querySelectorAll("*"));
+        const nodes = all.length + all.reduce((n, el) => n + (el.shadowRoot ? el.shadowRoot.querySelectorAll("*").length : 0), 0);
         if (nodes < 6) {
           setScriptFailed(true);
           track("widget_failed", { nodes });
