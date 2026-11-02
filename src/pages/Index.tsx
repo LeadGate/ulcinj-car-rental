@@ -3,6 +3,7 @@ import SEOHead from "@/components/SEOHead";
 import HeroSection from "@/components/HeroSection";
 import AffiliateWidget from "@/components/AffiliateWidget";
 import Section from "@/components/Section";
+import SeasonBlock from "@/components/SeasonBlock";
 import ImageDivider from "@/components/ImageDivider";
 import DataTable from "@/components/DataTable";
 import { InfoBox, WarningBox } from "@/components/InfoBox";
@@ -108,6 +109,11 @@ const Index = () => {
           <p className="text-gray-700 mb-4 leading-relaxed">Ulcinj is compact in the center, but the destinations that define the trip are spread across the <strong>Montenegrin Riviera</strong>, from <strong>Mala Plaža</strong> and the <strong>Old Town Ulcinj</strong> promenade to <strong>Valdanos Cove</strong>, <strong>Ada Bojana</strong>, <strong>Velika Plaža</strong>, and the inland link toward <strong>Virpazar</strong> and <strong>Skadar Lake</strong>. Montenegro recorded <strong>2.6 million tourist arrivals in 2024</strong>, and the country’s transport network still leaves many beach and nature spots poorly served by scheduled buses, so a car gives you a measurable time advantage for day trips.</p>
           <p className="text-gray-700 mb-4 leading-relaxed">A rental car also helps on longer coastal drives along the <strong>E-65 / E-851 / R-17 corridor</strong> and the <strong>Adriatic Highway (Jadranska Magistrala)</strong>, especially if you want to reach <strong>Cetinje</strong>, <strong>Stari Bar</strong>, <strong>Sveti Stefan</strong>, or the <strong>Bojana River</strong> area without waiting for a taxi. For a route plan that pairs beaches with inland stops, see our <a href="/beaches-day-trips/" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">beaches and day trips</a> guide.</p>
           <InfoBox><p>💡 <strong>Tip:</strong> Plan at least one full day for the <strong>Ulcinj Riviera</strong> and a second day for the <strong>Bay of Kotor</strong> or <strong>Skadar Lake</strong> if your itinerary includes both coast and inland sightseeing. A realistic loop from Ulcinj to <strong>Virpazar</strong> and back can take 3–5 hours without long stops, depending on traffic and border checks.</p></InfoBox>
+      </Section>
+
+      {/* When to go: rental prices by month (block conveyor, data src/data/season.json) */}
+      <Section>
+        <SeasonBlock headingClassName="text-2xl md:text-3xl font-bold text-foreground mb-6" />
       </Section>
 
       <Section

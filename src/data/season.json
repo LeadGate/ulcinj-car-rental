@@ -1,0 +1,61 @@
+{
+ "kind": "season",
+ "city": "Ulcinj",
+ "currency": "EUR",
+ "glyph": "€",
+ "prices_checked": "2 November 2026",
+ "months": [
+  {
+   "m": 1,
+   "price": 40
+  },
+  {
+   "m": 2,
+   "price": 40
+  },
+  {
+   "m": 3,
+   "price": 40
+  },
+  {
+   "m": 4,
+   "price": 40
+  },
+  {
+   "m": 5,
+   "price": 45
+  },
+  {
+   "m": 6,
+   "price": 55
+  },
+  {
+   "m": 7,
+   "price": 63
+  },
+  {
+   "m": 8,
+   "price": 65
+  },
+  {
+   "m": 9,
+   "price": null
+  },
+  {
+   "m": 10,
+   "price": null
+  },
+  {
+   "m": 11,
+   "price": 40
+  },
+  {
+   "m": 12,
+   "price": 40
+  }
+ ],
+ "climate": false,
+ "verdicts": [
+  "Cheapest of the months we priced: January (about €40/day); the most expensive: August (about €65/day)."
+ ]
+}
