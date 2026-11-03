@@ -1,13 +1,13 @@
 import { Link } from "react-router-dom";
 
 const footerLinks = [
-  { label: "Airport Transfers", path: "/airport-transfers" },
-  { label: "Beaches & Day Trips", path: "/beaches-day-trips" },
-  { label: "Driving & Parking", path: "/driving-parking-guide" },
-  { label: "FAQ", path: "/faq" },
-  { label: "About", path: "/about" },
-  { label: "Contact", path: "/contact" },
-  { label: "Privacy Policy", path: "/privacy-policy" },
+  { label: "Airport Transfers", path: "/airport-transfers/" },
+  { label: "Beaches & Day Trips", path: "/beaches-day-trips/" },
+  { label: "Driving & Parking", path: "/driving-parking-guide/" },
+  { label: "FAQ", path: "/faq/" },
+  { label: "About", path: "/about/" },
+  { label: "Contact", path: "/contact/" },
+  { label: "Privacy Policy", path: "/privacy-policy/" },
 ];
 
 const outboundLinks = [

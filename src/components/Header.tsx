@@ -3,12 +3,12 @@ import { Link, useLocation } from "react-router-dom";
 import { Menu, X } from "lucide-react";
 
 const navLinks = [
-  { label: "Prices", path: "/ulcinj-car-rental-prices" },
-  { label: "Airport Transfers", path: "/airport-transfers" },
-  { label: "Beaches & Day Trips", path: "/beaches-day-trips" },
-  { label: "Driving & Parking", path: "/driving-parking-guide" },
-  { label: "FAQ", path: "/faq" },
-  { label: "About", path: "/about" },
+  { label: "Prices", path: "/ulcinj-car-rental-prices/" },
+  { label: "Airport Transfers", path: "/airport-transfers/" },
+  { label: "Beaches & Day Trips", path: "/beaches-day-trips/" },
+  { label: "Driving & Parking", path: "/driving-parking-guide/" },
+  { label: "FAQ", path: "/faq/" },
+  { label: "About", path: "/about/" },
 ];
 
 const Header = () => {
