@@ -1,5 +1,5 @@
 // SeasonBlock — «когда ехать»: погода × цены проката по месяцам (конвейер блоков, мастер-копия
-// D:\CLAUDE\mentat\scripts\blocks\react_season\SeasonBlock.tsx; данные src/data/season.json пишет
+// mentat scripts/blocks/react_season/SeasonBlock.tsx; данные src/data/season.json пишет
 // scripts/blocks/season_react.py). Ту же разметку для статики главной рисует scripts/season_static.mjs —
 // правишь текст здесь, правь и там.
 // Рисует только содержимое: обёртку (Section шаблона) ставит главная.

@@ -1,7 +1,7 @@
 // @ts-nocheck
 // season_static.mjs — блок «когда ехать» в СТАТИКЕ главной (dist/index.html) для движков без JS.
 //
-// Мастер-копия: D:\CLAUDE\mentat\scripts\blocks\react_season\season_static.mjs (конвейер блоков).
+// Мастер-копия: mentat scripts/blocks/react_season/season_static.mjs (конвейер блоков).
 // Данные: src/data/season.json (пишет mentat scripts/blocks/season_react.py). Разметка повторяет
 // src/components/SeasonBlock.tsx — React при монтировании (createRoot) заменяет статику своей.
 //
