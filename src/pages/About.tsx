@@ -100,7 +100,7 @@ const AboutContact = () => {
         icon={<Car className="w-6 h-6" />}
         title="Get In Touch"
       >
-          <p className="text-gray-700 mb-4 leading-relaxed">Ulcinj Car Rental answers pre-booking questions by email and through the contact form, and the usual response time is within 24 hours.</p>
+          <p className="text-gray-700 mb-4 leading-relaxed">Ulcinj Car Rental answers pre-booking questions by email and through our <a href="/contact/" className="text-primary underline hover:text-accent">contact page</a>, and the usual response time is within 24 hours.</p>
           <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-4">
             <li><strong>Email:</strong> info@ulcinj-car-rental.com</li>
             <li><strong>Response Time:</strong> Within 24 hours for most requests, including vehicle availability, border documents, and pickup instructions.</li>
