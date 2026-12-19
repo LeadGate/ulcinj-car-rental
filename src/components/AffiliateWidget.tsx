@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { keepLocalrentCity } from "../lib/localrentCity";
 import { Search } from "lucide-react";
 
 // Mobile-resilience pattern (memory: feedback_widget_mobile_resilience.md, 2026-05-08)
@@ -70,6 +71,7 @@ const AffiliateWidget = () => {
         track("widget_failed", { reason: "script_onerror" });
       };
       containerRef.current.appendChild(script);
+      keepLocalrentCity(containerRef.current, WIDGET_DATA);
       // widget_abandoned (2026-08-31) closes the silent bucket. The detector
       // below speaks only at t+8s and only while the container is still
       // mounted, so a visitor who left earlier produced NO event at all:
