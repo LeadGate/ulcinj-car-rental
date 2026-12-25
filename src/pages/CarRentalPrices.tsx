@@ -76,7 +76,7 @@ const CarRentalPrices = () => {
           <div className="rounded-xl bg-card border border-border shadow-sm p-6">
             <p className="text-sm font-semibold uppercase tracking-wide text-muted-foreground mb-2">Delivered from other towns</p>
             <p className="text-2xl font-bold mb-2">€15–65 / day</p>
-            <p className="text-sm text-gray-700 leading-relaxed">Silvercar €35–65/day with insurance, GO Rent a Car from €33/day, MTL Rent a Car "from" €15/€25/€30 per day; MontenegroCar quotes only "base" rates for weekly rentals, and we have no confirmed daily rate for Tim Rent.</p>
+            <p className="text-sm text-gray-700 leading-relaxed">Silvercar €35–65/day with insurance, GO Rent a Car from €33/day, MTL Rent a Car "from" €15/€25/€30 per day; MontenegroCar quotes only "base" rates for weekly rentals, and Tim Rent lists €45–70 for three models.</p>
           </div>
           <div className="rounded-xl bg-card border border-border shadow-sm p-6">
             <p className="text-sm font-semibold uppercase tracking-wide text-muted-foreground mb-2">Driving to Albania</p>
@@ -90,7 +90,7 @@ const CarRentalPrices = () => {
       <Section title="Ulcinj Car Rental Prices Compared: 7 Offices" alt>
         <p className="text-gray-700 mb-4 leading-relaxed max-w-4xl">Every office below publishes its own terms, and where to find them differs: a dedicated Ulcinj page, a rental-conditions page, an FAQ or the site footer. This table pulls the numbers together directly from each company's own site: Elezović, Prego, GO Rent a Car, MontenegroCar and MTL checked 24 December 2026, Silvercar and Tim Rent 14 September 2026.</p>
         <p className="text-sm text-muted-foreground mb-2 md:hidden">Swipe sideways for all 7 columns →</p>
-        <DataTable headers={["Office", "Office in", "Daily price", "Deposit", "Payment", "Albania", "Airport delivery"]} rows={[["**Elezović Rent**", "Ulcinj", "€30–50 (5 models)", "not published", "cash only", "not allowed", "not published"], ["**Prego Rent a Car**", "Ulcinj", "VW Polo from €30; others on request", "not published", "cash or credit card (Sept 2026 terms)", "written permission (Sept 2026 terms)", "TGD/TIV pick-up; ask about the fee"], ["**Silvercar**", "Budva — delivers", "€35–65 with insurance", "€100–200; €0 with Full Coverage", "cash, debit or credit", "€50 one-time, prior notice", "TGD/TIV service; fee not published"], ["**GO Rent a Car**", "Podgorica — delivers", "from €33", "€100 in cash", "cash or card", "written permission + Green Card", "TGD/TIV, by price list; amount not published"], ["**MontenegroCar**", "Podgorica", "weekly base rate from €7.87; SUVs €40+", "credit card only", "cash, card or transfer", "written approval, else insurance void", "not published"], ["**MTL Rent a Car**", "Podgorica", "from €15 / €25 / €30", "= excess, credit card; none with full insurance", "cash, credit; debit with medium or full insurance", "written permission + €50 per country", "free meet & greet at TGD/TIV"], ["**Tim Rent**", "Bar", "not published", "€100–500, cash or card", "not published", "only if in the contract", "free for 3+ days"]]} />
+        <DataTable headers={["Office", "Office in", "Daily price", "Deposit", "Payment", "Albania", "Airport delivery"]} rows={[["**Elezović Rent**", "Ulcinj", "€30–50 (5 models)", "not published", "cash only", "not allowed", "not published"], ["**Prego Rent a Car**", "Ulcinj", "VW Polo from €30; others on request", "not published", "cash or credit card (Sept 2026 terms)", "written permission (Sept 2026 terms)", "TGD/TIV pick-up; ask about the fee"], ["**Silvercar**", "Budva — delivers", "€35–65 with insurance", "€100–200; €0 with Full Coverage", "cash, debit or credit", "€50 one-time, prior notice", "TGD/TIV service; fee not published"], ["**GO Rent a Car**", "Podgorica — delivers", "from €33", "€100 in cash", "cash or card", "written permission + Green Card", "TGD/TIV, by price list; amount not published"], ["**MontenegroCar**", "Podgorica", "weekly base rate from €7.87; SUVs €40+", "credit card only", "cash, card or transfer", "written approval, else insurance void", "not published"], ["**MTL Rent a Car**", "Podgorica", "from €15 / €25 / €30", "= excess, credit card; none with full insurance", "cash, credit; debit with medium or full insurance", "written permission + €50 per country", "free meet & greet at TGD/TIV"], ["**Tim Rent**", "Bar", "€45–70 (3 models)", "€100–500, cash or card", "not published", "only if in the contract", "free for 3+ days"]]} />
         <p className="text-sm text-muted-foreground mb-4">Prices per day as published on each company's own site: Elezović, Prego, GO Rent a Car, MontenegroCar and MTL checked 24 December 2026, Silvercar and Tim Rent 14 September 2026. Full terms for every office are in the cards below.</p>
         <InfoBox><p>💡 <strong>How to read it:</strong> check the "Office in" column before the price. An office based in Podgorica or Bar can still suit a beach stay on Velika Plaža or Ada Bojana if it actually delivers there — but it changes what "free delivery" and "Albania" mean for your trip.</p></InfoBox>
       </Section>
@@ -123,7 +123,7 @@ const CarRentalPrices = () => {
             base="Budva"
             rows={[
               { label: "Price", value: <>With insurance: <strong>€35/day</strong> (Citroën C3, Fabia, i20, Yaris), €40 (Polo, Clio), up to <strong>€65/day</strong> (Golf 8, Mercedes B-Class, Audi A3)</> },
-              { label: "Insurance", value: "CDW €5/day, SCDW €10/day (liability €300), Full Coverage €15/day (liability €0, no deposit)" },
+              { label: "Insurance", value: "CDW €5/day, SCDW €10/day (liability €300 in its FAQ, €500 in its rental conditions), Full Coverage €15/day (liability €0, no deposit)" },
               { label: "Deposit", value: "€100–200 by vehicle category; no credit card required for the deposit" },
               { label: "Albania", value: <><strong>€50 one-time</strong> fee, prior notice</> },
               { label: "Delivery", value: "Ulcinj points: City Delivery, Donji Stoj, Ada Bojana, Hotel Albatros, Velika Plaža; service at Tivat and Podgorica airports, no airport fee published" },
@@ -170,7 +170,7 @@ const CarRentalPrices = () => {
             href="https://timrent.me/en/car-rental-montenegro/"
             base="Bar"
             rows={[
-              { label: "Price", value: "Per-model prices could not be confirmed on the current site" },
+              { label: "Price", value: "Peugeot 208 €45/day, Peugeot 2008 automatic €70/day, VW Eos convertible €65/day in its Bar listing (December 2026, no dates or season stated)" },
               { label: "Deposit", value: <><strong>€100–500</strong>, cash or card</> },
               { label: "Albania", value: "Only if written into the rental contract" },
               { label: "Delivery", value: "Free to airports and seaside towns for rentals of 3 days or longer" },
