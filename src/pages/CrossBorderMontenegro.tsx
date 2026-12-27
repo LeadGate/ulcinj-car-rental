@@ -24,7 +24,7 @@ const CrossBorderMontenegro = () => {
 
       <HeroSection
         title="Cross-Border Car Rental from Ulcinj: Albania, Kosovo and Croatia"
-        subtitle={<><p>Ulcinj is Montenegro's southern outpost — the closest town to Albania and the natural gateway to Albania and Kosovo. Most Ulcinj renters who cross a border head south into Albania, not north into Croatia. That changes what you need to prepare: for Albania, arrange a paper Green Card through your rental company before departure. Albanian border insurance is a legal alternative if your rental company permits it.</p></>}
+        subtitle={<><p>Ulcinj is Montenegro's southern outpost — the closest town to Albania and the natural gateway to Albania and Kosovo. Most Ulcinj renters who cross a border head south into Albania, not north into Croatia. That changes what you need to prepare: for Albania, arrange a Green Card through your rental company before departure, on paper or as the insurer's PDF. Albanian border insurance is a legal alternative if your rental company permits it.</p></>}
         image="/5.webp"
         imageAlt="Cross-border car rental from Ulcinj, Montenegro"
         ctaText="Compare Car Rental Deals"
@@ -67,7 +67,7 @@ const CrossBorderMontenegro = () => {
           <li>The <strong>original vehicle registration document</strong> — copies are routinely rejected at Montenegrin, Albanian and neighbouring borders. Confirm it is in the glovebox before you leave Ulcinj.</li>
           <li>Your <strong>rental agreement plus a written cross-border authorization</strong> naming the countries you may enter. A verbal "that's fine" is not enough if you are stopped.</li>
           <li>Your <strong>passport</strong> — the Croatian/Schengen side now runs the EU's <a href="https://travel-europe.europa.eu/ees_en" target="_blank" rel="noopener noreferrer" className="text-primary underline hover:opacity-80">Entry/Exit System (EES)</a> biometric checks, which add a few minutes at that border.</li>
-          <li>For Albania, the <strong>paper Green Card</strong> or proof of Albanian border insurance permitted by your rental company.</li>
+          <li>For Albania, the <strong>Green Card</strong> or proof of Albanian border insurance permitted by your rental company. Since 1 January 2025 Albania has accepted the card on paper or as a PDF from the insurer; keep a printout as a backup.</li>
         </ul>
       </Section>
 
@@ -103,11 +103,11 @@ const CrossBorderMontenegro = () => {
 
       <Section icon={<HelpCircle className="w-6 h-6" />} title="Frequently Asked Questions" alt>
         <div className="space-y-6">
-          <div><h3 className="font-semibold text-lg mb-2">Can I drive my Ulcinj rental car into Albania?</h3><p className="text-gray-700 leading-relaxed">Yes, and it is the most common cross-border trip from Ulcinj — Shkodër is only 26–40 km away via the Sukobin/Muriqan joint checkpoint. Arrange a paper Green Card in advance through your rental company, since it comes from the car's own insurer. Albanian border insurance, sold on the Albanian side of the crossing, is a legal alternative if the company permits it.</p></div>
+          <div><h3 className="font-semibold text-lg mb-2">Can I drive my Ulcinj rental car into Albania?</h3><p className="text-gray-700 leading-relaxed">Yes, and it is the most common cross-border trip from Ulcinj — Shkodër is only 26–40 km away via the Sukobin/Muriqan joint checkpoint. Arrange a Green Card (paper or the insurer's PDF) in advance through your rental company, since it comes from the car's own insurer. Albanian border insurance, sold on the Albanian side of the crossing, is a legal alternative if the company permits it.</p></div>
           <div><h3 className="font-semibold text-lg mb-2">Do I need a Green Card for Kosovo?</h3><p className="text-gray-700 leading-relaxed">Yes, take a valid Montenegrin Green Card. With it you do not need to buy border insurance. Without it, border insurance for a personal vehicle is €15 for 15 days or €20 for one month. Ask your rental company for written permission too, as some do not allow Kosovo.</p></div>
           <div><h3 className="font-semibold text-lg mb-2">How long does the Sukobin/Muriqan crossing take?</h3><p className="text-gray-700 leading-relaxed">Summer weekend queues can stretch to about 2 hours. It is a single joint checkpoint covering Montenegrin and Albanian control in one stop, which roughly halves typical processing compared with a two-booth border.</p></div>
           <div><h3 className="font-semibold text-lg mb-2">Is a Green Card required for Croatia, Bosnia or Serbia?</h3><p className="text-gray-700 leading-relaxed">No. These fall under the Multilateral Agreement license-plate system, so your plates alone prove valid insurance. Any "Green Card fee" for those routes is a commercial surcharge, not a border-mandated cost.</p></div>
-          <div><h3 className="font-semibold text-lg mb-2">What documents must my rental company provide for a border crossing?</h3><p className="text-gray-700 leading-relaxed">The original vehicle registration (not a copy), a signed rental agreement with written cross-border authorization naming the countries, and, for Albania, a paper Green Card or the border insurance the company permits. Verify all are in the car before leaving Ulcinj.</p></div>
+          <div><h3 className="font-semibold text-lg mb-2">What documents must my rental company provide for a border crossing?</h3><p className="text-gray-700 leading-relaxed">The original vehicle registration (not a copy), a signed rental agreement with written cross-border authorization naming the countries, and, for Albania, a Green Card (paper or the insurer's PDF) or the border insurance the company permits. Verify all are in the car before leaving Ulcinj.</p></div>
           <div><h3 className="font-semibold text-lg mb-2">Is Croatia a realistic day trip from a car rented in Ulcinj?</h3><p className="text-gray-700 leading-relaxed">Not really — it is about 185 km away, much further than Albania, and best treated as a planned multi-day leg rather than a quick crossing.</p></div>
         </div>
       </Section>
